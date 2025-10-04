@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "Initial commit: Recipe Batch Analyzer with CI and tests"
+
+git branch -M main
+git remote add origin https://github.com/ashishcloud0206/Agentic_AI_New.git
+git push -u origin main
